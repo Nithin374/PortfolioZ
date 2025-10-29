@@ -1,0 +1,327 @@
+/* ===== GLOBAL STYLES (NEW "FRESH MINT" THEME) ===== */
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: 'Poppins', sans-serif;
+line-height: 1.7;
+margin: 0;
+padding: 0;
+/* Light background for the whole page /
+background-color: #f8fcfb;
+/ Dark text color for the whole page */
+color: #333;
+}
+
+/* ===== TYPOGRAPHY ===== */
+h1, h2, h3, h4, h5, h6 {
+font-weight: 700;
+margin-top: 0;
+}
+
+h1 {
+font-size: 3rem;
+}
+
+h2 {
+font-size: 2.25rem;
+text-align: center;
+/* NEW: Main theme color (Dark Mint) */
+color: #0d9488;
+margin-bottom: 40px;
+position: relative;
+}
+
+h2::after {
+content: '';
+display: block;
+width: 60px;
+height: 4px;
+/* NEW: Main theme color (Dark Mint) */
+background-color: #0d9488;
+border-radius: 2px;
+margin: 10px auto 0;
+}
+
+p, li {
+font-size: 1rem;
+color: #555;
+}
+
+ul {
+color: #555;
+}
+
+a {
+text-decoration: none;
+/* NEW: Main theme color (Dark Mint) */
+color: #0d9488;
+transition: color 0.3s ease;
+}
+
+a:hover {
+/* NEW: Lighter hover color */
+color: #14b8a6;
+}
+
+.container {
+max-width: 1000px;
+margin: 0 auto;
+padding: 0 20px;
+}
+
+/* ===== NAVBAR (LIGHT THEME) ===== /
+.navbar {
+/ White background for navbar */
+background-color: #ffffff;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+padding: 15px 0;
+position: sticky;
+top: 0;
+z-index: 1000;
+width: 100%;
+}
+
+.navbar-container {
+display: flex;
+justify-content: space-between;
+align-items: center;
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 20px;
+}
+
+.navbar .navbar-brand {
+/* NEW: Main theme color (Dark Mint) */
+color: #0d9488;
+font-weight: 700;
+font-size: 1.5rem;
+letter-spacing: 1px;
+}
+
+/* Styles for nav links (if you add them back) */
+.navbar .nav-link {
+color: #333;
+font-weight: 500;
+margin-left: 20px;
+padding-bottom: 5px;
+transition: all 0.3s ease;
+position: relative;
+}
+
+.navbar .nav-link::after {
+content: '';
+position: absolute;
+bottom: 0;
+left: 0;
+width: 0;
+height: 2px;
+/* NEW: Main theme color (Dark Mint) */
+background-color: #0d9488;
+transition: width 0.3s ease;
+}
+
+.navbar .nav-link:hover::after {
+width: 100%;
+}
+
+.navbar .nav-link.active {
+/* NEW: Main theme color (Dark Mint) */
+color: #0d9488;
+font-weight: 700;
+}
+
+.navbar .nav-link.active::after {
+width: 100%;
+}
+
+/* ===== HERO SECTION (NEW "MINT" GRADIENT) ===== /
+.hero {
+text-align: center;
+padding: 120px 20px 80px 20px;
+/ NEW: Aesthetic Gradient (Light Mint to Bright Teal) /
+background: linear-gradient(135deg, #ccfbf1 0%, #99f6e4 100%);
+color: #0f766e; / Dark teal text for high contrast */
+animation: fadeIn 1.5s ease-in-out;
+}
+
+.hero h1 {
+/* Removed text shadow, not needed on light bg /
+margin-bottom: 15px;
+color: #0d9488; / Darker mint for main heading */
+}
+
+.hero p {
+font-size: 1.25rem;
+color: #0f766e; /* Dark teal text for subtitle */
+margin-bottom: 30px;
+}
+
+/* ===== SECTIONS (LIGHT THEME) ===== /
+section {
+padding: 80px 0;
+/ White section background /
+background-color: #ffffff;
+/ Add a border to separate sections */
+border-bottom: 1px solid #eef2f1;
+}
+
+/* Make the "about" section (the first one) match the body bg */
+#about {
+background-color: #f8fcfb;
+}
+
+/* ===== CARDS (LIGHT THEME) ===== */
+.card-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 30px;
+margin-top: 40px;
+}
+
+.card {
+/* White card background /
+background-color: #ffffff;
+border-radius: 12px;
+/ Soft shadow */
+box-shadow: 0 6px 20px rgba(13, 148, 136, 0.07);
+overflow: hidden;
+transition: all 0.3s ease;
+border: 1px solid #eef2f1;
+}
+
+.card:hover {
+transform: translateY(-8px);
+box-shadow: 0 10px 25px rgba(13, 148, 136, 0.12);
+}
+
+.card-body {
+padding: 25px;
+}
+
+.card-body h3, .card-body h5 {
+/* NEW: Main theme color (Dark Mint) */
+color: #0d9488;
+margin-bottom: 10px;
+}
+
+/* ===== BUTTONS ===== */
+
+/* This is the base .btn class, themed to the new color /
+.btn {
+display: inline-block;
+/ NEW: Main theme color (Dark Mint) /
+background-color: #0d9488;
+color: white;
+padding: 12px 28px;
+border-radius: 30px;
+font-weight: 600;
+text-transform: uppercase;
+letter-spacing: 0.5px;
+transition: all 0.3s ease;
+/ NEW: Updated shadow color */
+box-shadow: 0 4px 10px rgba(13, 148, 136, 0.3);
+border: none;
+}
+
+.btn:hover {
+/* NEW: Darker mint hover /
+background-color: #0f766e;
+transform: translateY(-3px);
+/ NEW: Updated shadow color */
+box-shadow: 0 6px 15px rgba(13, 148, 136, 0.4);
+color: white;
+}
+
+/* New style for the hero button (if you add it back) /
+.btn-outline-light {
+background-color: transparent;
+/ NEW: Dark text for light bg */
+color: #0d9488;
+border: 2px solid #0d9488;
+box-shadow: none;
+}
+
+.btn-outline-light:hover {
+background-color: #0d9488;
+color: white; /* Match hero bg */
+border-color: #0d9488;
+transform: translateY(-3px);
+box-shadow: 0 6px 15px rgba(13, 148, 136, 0.2);
+}
+
+/* ===== CONTACT FORM (LIGHT) ===== */
+.contact-form {
+max-width: 700px;
+margin: 0 auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+width: 100%;
+padding: 15px;
+margin-bottom: 20px;
+/* Light inputs /
+background-color: #f8fcfb;
+border: 1px solid #eef2f1;
+border-radius: 8px;
+font-family: 'Poppins', sans-serif;
+font-size: 1rem;
+box-sizing: border-box;
+transition: all 0.3s ease;
+/ Dark text in inputs */
+color: #333;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+outline: none;
+/* NEW: Main theme color (Dark Mint) */
+border-color: #0d9488;
+box-shadow: 0 0 8px rgba(13, 148, 136, 0.3);
+}
+
+.contact-form button {
+width: 100%;
+border: none;
+cursor: pointer;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+background-color: #222;
+color: #aaa;
+text-align: center;
+padding: 30px 20px;
+margin-top: 40px;
+border-top: 1px solid #333;
+}
+
+.footer p {
+margin: 0;
+color: #aaa;
+}
+
+.footer-links a {
+color: white;
+margin: 0 10px;
+font-size: 1.5rem;
+}
+
+.footer-links a:hover {
+/* NEW: Lighter hover color */
+color: #14b8a6;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+from {
+opacity: 0;
+transform: translateY(20px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
